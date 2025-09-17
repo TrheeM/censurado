@@ -1,0 +1,521 @@
+export type Locale = "pt" | "en" | "es"
+
+export interface Translations {
+  [key: string]: string | Translations
+}
+
+export const translations: Record<Locale, Translations> = {
+  pt: {
+    common: {
+      welcome: "Bem-vindo",
+      login: "Entrar",
+      register: "Cadastrar",
+      logout: "Sair",
+      deposit: "Depositar",
+      withdraw: "Sacar",
+      balance: "Saldo",
+      bonus: "Bônus",
+      games: "Jogos",
+      profile: "Perfil",
+      settings: "Configurações",
+      support: "Suporte",
+      language: "Idioma",
+      currency: "Moeda",
+      loading: "Carregando...",
+      error: "Erro",
+      success: "Sucesso",
+      cancel: "Cancelar",
+      confirm: "Confirmar",
+      save: "Salvar",
+      edit: "Editar",
+      delete: "Excluir",
+      search: "Pesquisar",
+      filter: "Filtrar",
+      sort: "Ordenar",
+      next: "Próximo",
+      previous: "Anterior",
+      close: "Fechar",
+      open: "Abrir",
+      play: "Jogar",
+      bet: "Apostar",
+      win: "Ganhar",
+      lose: "Perder",
+    },
+    auth: {
+      loginTitle: "Faça login na sua conta",
+      registerTitle: "Crie sua conta",
+      email: "E-mail",
+      password: "Senha",
+      confirmPassword: "Confirmar senha",
+      forgotPassword: "Esqueceu a senha?",
+      rememberMe: "Lembrar de mim",
+      alreadyHaveAccount: "Já tem uma conta?",
+      dontHaveAccount: "Não tem uma conta?",
+      loginSuccess: "Login realizado com sucesso!",
+      registerSuccess: "Cadastro realizado com sucesso!",
+      invalidCredentials: "Credenciais inválidas",
+      emailRequired: "E-mail é obrigatório",
+      passwordRequired: "Senha é obrigatória",
+      passwordTooShort: "Senha deve ter pelo menos 8 caracteres",
+      passwordsNotMatch: "Senhas não coincidem",
+    },
+    games: {
+      slots: "Caça-níqueis",
+      liveGames: "Jogos ao Vivo",
+      tableGames: "Jogos de Mesa",
+      crash: "Crash",
+      mines: "Mines",
+      plinko: "Plinko",
+      blackjack: "Blackjack",
+      roulette: "Roleta",
+      baccarat: "Bacará",
+      poker: "Poker",
+      playNow: "Jogar Agora",
+      demoMode: "Modo Demo",
+      realMode: "Modo Real",
+      betAmount: "Valor da Aposta",
+      autoplay: "Jogo Automático",
+      maxWin: "Ganho Máximo",
+      rtp: "RTP",
+      volatility: "Volatilidade",
+      paylines: "Linhas de Pagamento",
+    },
+    payments: {
+      depositTitle: "Fazer Depósito",
+      withdrawTitle: "Solicitar Saque",
+      amount: "Valor",
+      method: "Método",
+      pix: "PIX",
+      creditCard: "Cartão de Crédito",
+      crypto: "Criptomoeda",
+      bankTransfer: "Transferência Bancária",
+      minAmount: "Valor Mínimo",
+      maxAmount: "Valor Máximo",
+      fee: "Taxa",
+      processingTime: "Tempo de Processamento",
+      instant: "Instantâneo",
+      pending: "Pendente",
+      completed: "Concluído",
+      failed: "Falhou",
+      cancelled: "Cancelado",
+      transactionHistory: "Histórico de Transações",
+    },
+    bonuses: {
+      welcomeBonus: "Bônus de Boas-vindas",
+      depositBonus: "Bônus de Depósito",
+      cashback: "Cashback",
+      vipProgram: "Programa VIP",
+      promoCode: "Código Promocional",
+      tournaments: "Torneios",
+      wageringRequirement: "Requisito de Aposta",
+      bonusBalance: "Saldo de Bônus",
+      realBalance: "Saldo Real",
+      claimBonus: "Resgatar Bônus",
+      bonusExpires: "Bônus expira em",
+      enterPromoCode: "Digite o código promocional",
+      applyCode: "Aplicar Código",
+      vipLevel: "Nível VIP",
+      vipPoints: "Pontos VIP",
+      nextLevel: "Próximo Nível",
+    },
+    dashboard: {
+      overview: "Visão Geral",
+      recentActivity: "Atividade Recente",
+      favoriteGames: "Jogos Favoritos",
+      quickActions: "Ações Rápidas",
+      statistics: "Estatísticas",
+      totalDeposits: "Total de Depósitos",
+      totalWithdrawals: "Total de Saques",
+      totalBets: "Total de Apostas",
+      totalWins: "Total de Ganhos",
+      winRate: "Taxa de Vitória",
+      biggestWin: "Maior Ganho",
+      gamesPlayed: "Jogos Jogados",
+      timeSpent: "Tempo Gasto",
+    },
+    admin: {
+      adminPanel: "Painel Administrativo",
+      users: "Usuários",
+      transactions: "Transações",
+      reports: "Relatórios",
+      settings: "Configurações",
+      analytics: "Analytics",
+      userManagement: "Gerenciamento de Usuários",
+      gameManagement: "Gerenciamento de Jogos",
+      bonusManagement: "Gerenciamento de Bônus",
+      paymentManagement: "Gerenciamento de Pagamentos",
+      kycReview: "Revisão KYC",
+      supportTickets: "Tickets de Suporte",
+    },
+  },
+  en: {
+    common: {
+      welcome: "Welcome",
+      login: "Login",
+      register: "Register",
+      logout: "Logout",
+      deposit: "Deposit",
+      withdraw: "Withdraw",
+      balance: "Balance",
+      bonus: "Bonus",
+      games: "Games",
+      profile: "Profile",
+      settings: "Settings",
+      support: "Support",
+      language: "Language",
+      currency: "Currency",
+      loading: "Loading...",
+      error: "Error",
+      success: "Success",
+      cancel: "Cancel",
+      confirm: "Confirm",
+      save: "Save",
+      edit: "Edit",
+      delete: "Delete",
+      search: "Search",
+      filter: "Filter",
+      sort: "Sort",
+      next: "Next",
+      previous: "Previous",
+      close: "Close",
+      open: "Open",
+      play: "Play",
+      bet: "Bet",
+      win: "Win",
+      lose: "Lose",
+    },
+    auth: {
+      loginTitle: "Login to your account",
+      registerTitle: "Create your account",
+      email: "Email",
+      password: "Password",
+      confirmPassword: "Confirm password",
+      forgotPassword: "Forgot password?",
+      rememberMe: "Remember me",
+      alreadyHaveAccount: "Already have an account?",
+      dontHaveAccount: "Don't have an account?",
+      loginSuccess: "Login successful!",
+      registerSuccess: "Registration successful!",
+      invalidCredentials: "Invalid credentials",
+      emailRequired: "Email is required",
+      passwordRequired: "Password is required",
+      passwordTooShort: "Password must be at least 8 characters",
+      passwordsNotMatch: "Passwords don't match",
+    },
+    games: {
+      slots: "Slots",
+      liveGames: "Live Games",
+      tableGames: "Table Games",
+      crash: "Crash",
+      mines: "Mines",
+      plinko: "Plinko",
+      blackjack: "Blackjack",
+      roulette: "Roulette",
+      baccarat: "Baccarat",
+      poker: "Poker",
+      playNow: "Play Now",
+      demoMode: "Demo Mode",
+      realMode: "Real Mode",
+      betAmount: "Bet Amount",
+      autoplay: "Autoplay",
+      maxWin: "Max Win",
+      rtp: "RTP",
+      volatility: "Volatility",
+      paylines: "Paylines",
+    },
+    payments: {
+      depositTitle: "Make Deposit",
+      withdrawTitle: "Request Withdrawal",
+      amount: "Amount",
+      method: "Method",
+      pix: "PIX",
+      creditCard: "Credit Card",
+      crypto: "Cryptocurrency",
+      bankTransfer: "Bank Transfer",
+      minAmount: "Min Amount",
+      maxAmount: "Max Amount",
+      fee: "Fee",
+      processingTime: "Processing Time",
+      instant: "Instant",
+      pending: "Pending",
+      completed: "Completed",
+      failed: "Failed",
+      cancelled: "Cancelled",
+      transactionHistory: "Transaction History",
+    },
+    bonuses: {
+      welcomeBonus: "Welcome Bonus",
+      depositBonus: "Deposit Bonus",
+      cashback: "Cashback",
+      vipProgram: "VIP Program",
+      promoCode: "Promo Code",
+      tournaments: "Tournaments",
+      wageringRequirement: "Wagering Requirement",
+      bonusBalance: "Bonus Balance",
+      realBalance: "Real Balance",
+      claimBonus: "Claim Bonus",
+      bonusExpires: "Bonus expires in",
+      enterPromoCode: "Enter promo code",
+      applyCode: "Apply Code",
+      vipLevel: "VIP Level",
+      vipPoints: "VIP Points",
+      nextLevel: "Next Level",
+    },
+    dashboard: {
+      overview: "Overview",
+      recentActivity: "Recent Activity",
+      favoriteGames: "Favorite Games",
+      quickActions: "Quick Actions",
+      statistics: "Statistics",
+      totalDeposits: "Total Deposits",
+      totalWithdrawals: "Total Withdrawals",
+      totalBets: "Total Bets",
+      totalWins: "Total Wins",
+      winRate: "Win Rate",
+      biggestWin: "Biggest Win",
+      gamesPlayed: "Games Played",
+      timeSpent: "Time Spent",
+    },
+    admin: {
+      adminPanel: "Admin Panel",
+      users: "Users",
+      transactions: "Transactions",
+      reports: "Reports",
+      settings: "Settings",
+      analytics: "Analytics",
+      userManagement: "User Management",
+      gameManagement: "Game Management",
+      bonusManagement: "Bonus Management",
+      paymentManagement: "Payment Management",
+      kycReview: "KYC Review",
+      supportTickets: "Support Tickets",
+    },
+  },
+  es: {
+    common: {
+      welcome: "Bienvenido",
+      login: "Iniciar sesión",
+      register: "Registrarse",
+      logout: "Cerrar sesión",
+      deposit: "Depositar",
+      withdraw: "Retirar",
+      balance: "Saldo",
+      bonus: "Bono",
+      games: "Juegos",
+      profile: "Perfil",
+      settings: "Configuración",
+      support: "Soporte",
+      language: "Idioma",
+      currency: "Moneda",
+      loading: "Cargando...",
+      error: "Error",
+      success: "Éxito",
+      cancel: "Cancelar",
+      confirm: "Confirmar",
+      save: "Guardar",
+      edit: "Editar",
+      delete: "Eliminar",
+      search: "Buscar",
+      filter: "Filtrar",
+      sort: "Ordenar",
+      next: "Siguiente",
+      previous: "Anterior",
+      close: "Cerrar",
+      open: "Abrir",
+      play: "Jugar",
+      bet: "Apostar",
+      win: "Ganar",
+      lose: "Perder",
+    },
+    auth: {
+      loginTitle: "Inicia sesión en tu cuenta",
+      registerTitle: "Crea tu cuenta",
+      email: "Correo electrónico",
+      password: "Contraseña",
+      confirmPassword: "Confirmar contraseña",
+      forgotPassword: "¿Olvidaste tu contraseña?",
+      rememberMe: "Recordarme",
+      alreadyHaveAccount: "¿Ya tienes una cuenta?",
+      dontHaveAccount: "¿No tienes una cuenta?",
+      loginSuccess: "¡Inicio de sesión exitoso!",
+      registerSuccess: "¡Registro exitoso!",
+      invalidCredentials: "Credenciales inválidas",
+      emailRequired: "El correo electrónico es obligatorio",
+      passwordRequired: "La contraseña es obligatoria",
+      passwordTooShort: "La contraseña debe tener al menos 8 caracteres",
+      passwordsNotMatch: "Las contraseñas no coinciden",
+    },
+    games: {
+      slots: "Tragamonedas",
+      liveGames: "Juegos en Vivo",
+      tableGames: "Juegos de Mesa",
+      crash: "Crash",
+      mines: "Minas",
+      plinko: "Plinko",
+      blackjack: "Blackjack",
+      roulette: "Ruleta",
+      baccarat: "Bacará",
+      poker: "Póker",
+      playNow: "Jugar Ahora",
+      demoMode: "Modo Demo",
+      realMode: "Modo Real",
+      betAmount: "Cantidad de Apuesta",
+      autoplay: "Juego Automático",
+      maxWin: "Ganancia Máxima",
+      rtp: "RTP",
+      volatility: "Volatilidad",
+      paylines: "Líneas de Pago",
+    },
+    payments: {
+      depositTitle: "Hacer Depósito",
+      withdrawTitle: "Solicitar Retiro",
+      amount: "Cantidad",
+      method: "Método",
+      pix: "PIX",
+      creditCard: "Tarjeta de Crédito",
+      crypto: "Criptomoneda",
+      bankTransfer: "Transferencia Bancaria",
+      minAmount: "Cantidad Mínima",
+      maxAmount: "Cantidad Máxima",
+      fee: "Tarifa",
+      processingTime: "Tiempo de Procesamiento",
+      instant: "Instantáneo",
+      pending: "Pendiente",
+      completed: "Completado",
+      failed: "Falló",
+      cancelled: "Cancelado",
+      transactionHistory: "Historial de Transacciones",
+    },
+    bonuses: {
+      welcomeBonus: "Bono de Bienvenida",
+      depositBonus: "Bono de Depósito",
+      cashback: "Reembolso",
+      vipProgram: "Programa VIP",
+      promoCode: "Código Promocional",
+      tournaments: "Torneos",
+      wageringRequirement: "Requisito de Apuesta",
+      bonusBalance: "Saldo de Bono",
+      realBalance: "Saldo Real",
+      claimBonus: "Reclamar Bono",
+      bonusExpires: "El bono expira en",
+      enterPromoCode: "Ingresa el código promocional",
+      applyCode: "Aplicar Código",
+      vipLevel: "Nivel VIP",
+      vipPoints: "Puntos VIP",
+      nextLevel: "Siguiente Nivel",
+    },
+    dashboard: {
+      overview: "Resumen",
+      recentActivity: "Actividad Reciente",
+      favoriteGames: "Juegos Favoritos",
+      quickActions: "Acciones Rápidas",
+      statistics: "Estadísticas",
+      totalDeposits: "Total de Depósitos",
+      totalWithdrawals: "Total de Retiros",
+      totalBets: "Total de Apuestas",
+      totalWins: "Total de Ganancias",
+      winRate: "Tasa de Victoria",
+      biggestWin: "Mayor Ganancia",
+      gamesPlayed: "Juegos Jugados",
+      timeSpent: "Tiempo Gastado",
+    },
+    admin: {
+      adminPanel: "Panel de Administración",
+      users: "Usuarios",
+      transactions: "Transacciones",
+      reports: "Reportes",
+      settings: "Configuración",
+      analytics: "Analíticas",
+      userManagement: "Gestión de Usuarios",
+      gameManagement: "Gestión de Juegos",
+      bonusManagement: "Gestión de Bonos",
+      paymentManagement: "Gestión de Pagos",
+      kycReview: "Revisión KYC",
+      supportTickets: "Tickets de Soporte",
+    },
+  },
+}
+
+export class I18n {
+  private static locale: Locale = "pt"
+
+  static setLocale(locale: Locale) {
+    this.locale = locale
+    if (typeof window !== "undefined") {
+      localStorage.setItem("locale", locale)
+    }
+  }
+
+  static getLocale(): Locale {
+    if (typeof window !== "undefined") {
+      const stored = localStorage.getItem("locale") as Locale
+      if (stored && ["pt", "en", "es"].includes(stored)) {
+        this.locale = stored
+      }
+    }
+    return this.locale
+  }
+
+  static t(key: string, params?: Record<string, string | number>): string {
+    const keys = key.split(".")
+    let value: any = translations[this.locale]
+
+    for (const k of keys) {
+      if (value && typeof value === "object" && k in value) {
+        value = value[k]
+      } else {
+        console.warn(`Translation key not found: ${key}`)
+        return key
+      }
+    }
+
+    if (typeof value !== "string") {
+      console.warn(`Translation value is not a string: ${key}`)
+      return key
+    }
+
+    if (params) {
+      return value.replace(/\{\{(\w+)\}\}/g, (match, paramKey) => {
+        return params[paramKey]?.toString() || match
+      })
+    }
+
+    return value
+  }
+
+  static formatCurrency(amount: number, currency = "BRL"): string {
+    const locale = this.locale === "pt" ? "pt-BR" : this.locale === "es" ? "es-ES" : "en-US"
+    return new Intl.NumberFormat(locale, {
+      style: "currency",
+      currency: currency,
+    }).format(amount)
+  }
+
+  static formatDate(date: Date): string {
+    const locale = this.locale === "pt" ? "pt-BR" : this.locale === "es" ? "es-ES" : "en-US"
+    return new Intl.DateTimeFormat(locale, {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    }).format(date)
+  }
+
+  static formatNumber(number: number): string {
+    const locale = this.locale === "pt" ? "pt-BR" : this.locale === "es" ? "es-ES" : "en-US"
+    return new Intl.NumberFormat(locale).format(number)
+  }
+}
+
+// Hook para usar no React
+export function useTranslation() {
+  return {
+    t: I18n.t.bind(I18n),
+    locale: I18n.getLocale(),
+    setLocale: I18n.setLocale.bind(I18n),
+    formatCurrency: I18n.formatCurrency.bind(I18n),
+    formatDate: I18n.formatDate.bind(I18n),
+    formatNumber: I18n.formatNumber.bind(I18n),
+  }
+}
